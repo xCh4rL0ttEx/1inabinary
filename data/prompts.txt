@@ -1,0 +1,1375 @@
+# One in a Binary prompts
+# A prompt starts with: == id | category | question | optional prefix/suffix to ignore
+# Then one answer per line, most common first. Extra accepted spellings go after |, split by commas.
+# The checker in tools/checker runs on every push and flags mistakes.
+
+== lang | Languages | Name a programming language
+Python
+JavaScript | js
+Java
+C++ | cpp, cplusplus
+C
+C# | csharp
+TypeScript | ts
+HTML
+PHP
+Rust
+Go | golang
+Ruby
+Swift
+Kotlin
+SQL
+Lua
+R
+Dart
+Scala
+Perl
+Assembly | asm
+Haskell
+Bash | shell
+MATLAB
+Elixir
+Objective-C | objc
+Visual Basic | vb, vbnet
+Julia
+Clojure
+F# | fsharp
+Erlang
+Fortran
+COBOL
+Lisp | commonlisp
+Groovy
+Zig
+Scratch
+Pascal | delphi
+Nim
+OCaml
+Prolog
+Elm
+Crystal
+Solidity
+GDScript
+Ada
+Smalltalk
+Racket
+Scheme
+Brainfuck | bf
+APL
+Forth
+V | vlang
+Odin
+Mojo
+Gleam
+Carbon
+Haxe
+Hack
+Raku
+Tcl
+ABAP
+Apex
+Chapel
+Idris
+Agda
+Coq
+Lean
+BASIC
+Logo
+Simula
+ALGOL
+Modula-2
+Oberon
+Eiffel
+Io
+Factor
+Red
+Rebol
+Pony
+Ballerina
+Wren
+Janet
+Fennel
+Befunge
+Malbolge
+Whitespace
+LOLCODE
+Piet
+INTERCAL
+Rockstar
+
+== jslib | JavaScript | Name a JavaScript framework or library
+React | reactjs
+Vue | vuejs
+Angular
+jQuery
+Next.js | next
+Svelte
+Node.js | node
+Express | expressjs
+Nuxt
+Three.js | three
+Astro
+Remix
+Gatsby
+Solid | solidjs
+Preact
+Ember
+Backbone
+D3 | d3js
+Lodash
+Redux
+Electron
+React Native
+Alpine.js | alpine
+Axios
+Chart.js
+Socket.io
+NestJS | nest
+RxJS
+Lit
+Qwik
+Meteor
+Ionic
+GSAP
+p5.js | p5
+Moment | momentjs
+Zod
+Zustand
+Htmx
+Hono
+Fastify
+Koa
+SvelteKit
+Stimulus
+Underscore
+Ramda
+Knockout
+Dojo
+MooTools
+Prototype
+Inferno
+Aurelia
+Marko
+Polymer
+Riot
+Hyperapp
+Mithril
+Anime.js | anime
+Fresh
+Elysia
+
+== pylib | Python | Name a Python library
+NumPy
+Pandas
+Requests
+Flask
+Django
+Matplotlib
+TensorFlow
+PyTorch | torch
+scikit-learn | sklearn
+Pygame
+BeautifulSoup | bs4, beautifulsoup4
+Selenium
+FastAPI
+Seaborn
+SciPy
+Pillow | pil
+OpenCV | cv2
+Keras
+Tkinter
+discord.py
+Scrapy
+SQLAlchemy
+pytest
+Plotly
+Streamlit
+Pydantic
+asyncio
+Celery
+NLTK
+spaCy
+Transformers | huggingface
+Rich
+Click
+Typer
+Kivy
+PyQt | pyqt5, pyqt6
+Pyglet
+Tornado
+aiohttp
+httpx
+Polars
+Dask
+SymPy
+NetworkX
+Bokeh
+Gradio
+LangChain
+tqdm
+Jinja | jinja2
+PyYAML | yaml
+lxml
+PyAutoGUI
+Turtle
+Faker
+XGBoost
+LightGBM
+JAX
+Numba
+Cython
+Arrow
+Pendulum
+Loguru
+attrs
+Twisted
+Trio
+Bottle
+Pyramid
+Sanic
+Falcon
+Arcade
+Ursina
+Manim
+Paramiko
+Marshmallow
+Pexpect
+Pyperclip
+Hypothesis
+
+== http | Web | Name an HTTP status code
+404 | not found
+200 | ok
+500 | internal server error
+403 | forbidden
+401 | unauthorized
+301 | moved permanently
+400 | bad request
+418 | im a teapot, teapot
+201 | created
+502 | bad gateway
+503 | service unavailable
+302 | found
+429 | too many requests
+204 | no content
+304 | not modified
+504 | gateway timeout
+409 | conflict
+422 | unprocessable
+405 | method not allowed
+307 | temporary redirect
+308 | permanent redirect
+408 | request timeout
+410 | gone
+413
+415
+202 | accepted
+100 | continue
+101 | switching protocols
+206 | partial content
+303 | see other
+300
+411
+412
+414
+416
+417
+421
+423
+424
+425
+426
+428
+431
+451
+501
+505
+506
+507
+508
+510
+511
+102
+103 | early hints
+203
+205
+207
+208
+226
+305
+
+== git | Git | Name a Git command | prefix git
+commit
+push
+pull
+clone
+add
+status
+merge
+checkout
+branch
+rebase
+log
+init
+stash
+fetch
+diff
+reset
+revert
+cherry-pick
+switch
+restore
+tag
+remote
+blame
+show
+bisect
+reflog
+rm
+mv
+clean
+config
+submodule
+worktree
+grep
+describe
+shortlog
+archive
+gc
+am
+apply
+format-patch
+bundle
+notes
+fsck
+sparse-checkout
+maintenance
+range-diff
+filter-branch
+rerere
+
+== html | Web | Name an HTML tag
+div
+p
+a
+span
+img
+h1
+body
+head
+html
+button
+input
+form
+ul
+li
+table
+script
+style
+link
+meta
+title
+section
+nav
+header
+footer
+br
+h2
+iframe
+video
+canvas
+label
+select
+textarea
+audio
+svg
+main
+article
+aside
+strong
+em
+b
+i
+tr
+td
+th
+ol
+option
+code
+pre
+hr
+blockquote
+figure
+figcaption
+details
+summary
+dialog
+template
+thead
+tbody
+tfoot
+caption
+small
+sub
+sup
+abbr
+kbd
+mark
+time
+progress
+meter
+output
+datalist
+fieldset
+legend
+picture
+source
+track
+noscript
+address
+cite
+q
+samp
+var
+dl
+dt
+dd
+slot
+embed
+object
+map
+area
+colgroup
+col
+optgroup
+del
+ins
+s
+u
+menu
+search
+hgroup
+data
+ruby
+rt
+rp
+bdi
+bdo
+wbr
+
+== db | Databases | Name a database
+MySQL
+PostgreSQL | postgres
+MongoDB | mongo
+SQLite
+Redis
+Firebase
+Oracle
+SQL Server | mssql, microsoft sql server
+MariaDB
+DynamoDB
+Supabase
+Cassandra
+Elasticsearch
+Firestore
+Neo4j
+Snowflake
+BigQuery
+CouchDB
+Couchbase
+CockroachDB
+DuckDB
+ClickHouse
+InfluxDB
+TimescaleDB
+Memcached
+Microsoft Access | access
+DB2
+PlanetScale
+Neon
+Turso
+Realm
+IndexedDB
+Pinecone
+Cosmos DB
+ScyllaDB
+HBase
+Teradata
+SurrealDB
+ArangoDB
+RethinkDB
+FaunaDB | fauna
+H2
+LevelDB
+RocksDB
+etcd
+Riak
+Chroma
+Qdrant
+Milvus
+Weaviate
+Informix
+Sybase
+FoxPro
+VoltDB
+Berkeley DB
+Datomic
+
+== editor | Tools | Name a code editor or IDE
+VS Code | visual studio code
+Visual Studio
+IntelliJ | intellij idea
+Vim
+Notepad++
+Sublime Text | sublime
+PyCharm
+Neovim | nvim
+Eclipse
+Android Studio
+Xcode
+Atom
+Emacs
+Cursor
+Notepad
+WebStorm
+Nano
+Zed
+NetBeans
+Replit
+Jupyter
+Code::Blocks
+Arduino IDE | arduino
+Brackets
+CLion
+Rider
+Windsurf
+PhpStorm
+GoLand
+RStudio
+Spyder
+Thonny
+IDLE
+Fleet
+RubyMine
+Dreamweaver
+Geany
+Kate
+Gedit
+Helix
+BlueJ
+TextMate
+BBEdit
+Nova
+Kakoune
+Lapce
+micro
+Acme
+Turbo Pascal
+ed
+
+== linux | Terminal | Name a Linux command
+ls
+cd
+sudo
+grep
+mkdir
+rm
+cat
+cp
+mv
+pwd
+echo
+chmod
+touch
+nano
+top
+ssh
+apt
+ps
+kill
+find
+man
+clear
+curl
+wget
+tar
+vim
+htop
+df
+whoami
+exit
+history
+ping
+chown
+sed
+awk
+less
+head
+tail
+du
+diff
+sort
+ln
+uniq
+wc
+xargs
+which
+alias
+export
+uname
+free
+uptime
+tee
+crontab
+systemctl
+journalctl
+lsof
+netstat
+ip
+ifconfig
+mount
+umount
+dd
+rsync
+scp
+zip
+unzip
+gzip
+env
+watch
+tmux
+screen
+cut
+tr
+nohup
+date
+cal
+sleep
+file
+stat
+passwd
+useradd
+groups
+id
+lsblk
+fdisk
+dmesg
+strace
+chroot
+bc
+yes
+seq
+shuf
+rev
+nl
+basename
+dirname
+readlink
+cowsay
+sl
+fortune
+factor
+shred
+banner
+tac
+
+== css | Web | Name a CSS property
+color
+display
+margin
+padding
+width
+height
+background
+background-color
+font-size
+border
+position
+flex
+font-family
+text-align
+z-index
+opacity
+justify-content
+align-items
+border-radius
+top
+left
+right
+bottom
+overflow
+box-shadow
+transition
+transform
+cursor
+line-height
+font-weight
+gap
+max-width
+min-height
+flex-direction
+grid
+text-decoration
+visibility
+animation
+filter
+content
+float
+clear
+outline
+list-style
+white-space
+letter-spacing
+object-fit
+grid-template-columns
+box-sizing
+backdrop-filter
+clip-path
+pointer-events
+user-select
+aspect-ratio
+inset
+text-shadow
+word-break
+resize
+scroll-behavior
+mix-blend-mode
+will-change
+contain
+isolation
+writing-mode
+hyphens
+caret-color
+accent-color
+tab-size
+text-indent
+vertical-align
+columns
+perspective
+backface-visibility
+overscroll-behavior
+touch-action
+place-items
+scroll-snap-type
+font-variant
+counter-reset
+quotes
+image-rendering
+orphans
+widows
+hanging-punctuation
+
+== people | Legends | Name a famous programmer or computer scientist
+Linus Torvalds | torvalds
+Alan Turing | turing
+Ada Lovelace | lovelace
+Bill Gates | gates
+Grace Hopper | hopper
+Mark Zuckerberg | zuckerberg
+Steve Wozniak | wozniak, woz
+Dennis Ritchie | ritchie
+Guido van Rossum | guido, van rossum
+Tim Berners-Lee | berners-lee
+John Carmack | carmack
+Margaret Hamilton
+Ken Thompson
+Bjarne Stroustrup | stroustrup
+James Gosling | gosling
+Brendan Eich | eich
+Donald Knuth | knuth
+Richard Stallman | stallman, rms
+Edsger Dijkstra | dijkstra
+John von Neumann | von neumann
+Charles Babbage | babbage
+Terry Davis
+Yukihiro Matsumoto | matz, matsumoto
+Rasmus Lerdorf | lerdorf
+Anders Hejlsberg | hejlsberg
+Larry Wall
+John McCarthy | mccarthy
+Ryan Dahl
+Dan Abramov | abramov
+Niklaus Wirth | wirth
+Barbara Liskov | liskov
+Tony Hoare
+Alan Kay
+Rich Hickey | hickey
+Chris Lattner | lattner
+Radia Perlman | perlman
+Katherine Johnson
+John Backus | backus
+Martin Fowler | fowler
+Kent Beck
+Ward Cunningham | cunningham
+Grady Booch | booch
+Graydon Hoare
+Fran Allen | frances allen
+
+== ds | Computer science | Name a data structure
+Array
+Linked list
+Stack
+Queue
+Hash map | hash table, map
+Tree
+Binary tree
+Graph
+Heap
+Set
+Dictionary | dict
+Binary search tree | bst
+Tuple
+Matrix
+Priority queue
+Trie | prefix tree
+Deque
+Vector
+List
+AVL tree
+Red-black tree
+B-tree
+Doubly linked list
+Circular buffer | ring buffer
+Hash set
+Bitset | bit array
+Bloom filter
+Skip list
+Segment tree
+Fenwick tree | binary indexed tree
+Union find | disjoint set
+Quadtree
+Octree
+k-d tree
+Suffix tree
+Suffix array
+Radix tree
+Splay tree
+Treap
+B+ tree
+Sparse table
+Cartesian tree
+Van Emde Boas tree
+Rope
+
+== sort | Computer science | Name a sorting algorithm | suffix sorting, sort
+Bubble sort
+Quick sort
+Merge sort
+Insertion sort
+Selection sort
+Heap sort
+Radix sort
+Bogo sort
+Counting sort
+Bucket sort
+Shell sort
+Tim sort
+Cocktail sort | cocktail shaker
+Comb sort
+Gnome sort
+Intro sort
+Sleep sort
+Stalin sort
+Pancake sort
+Cycle sort
+Stooge sort
+Odd-even sort
+Bitonic sort
+Tree sort
+Pigeonhole sort
+Patience sort
+Bead sort | gravity
+Strand sort
+Library sort
+Block sort
+Slow sort
+Flash sort
+Burst sort
+Spaghetti sort
+Smooth sort
+
+== pykw | Python | Name a Python keyword
+if
+else
+for
+def
+while
+return
+import
+class
+in
+elif
+True
+False
+None
+and
+or
+not
+try
+except
+from
+as
+with
+lambda
+break
+continue
+pass
+is
+finally
+raise
+yield
+global
+assert
+del
+async
+await
+match
+case
+nonlocal
+
+== ext | Files | Name a file extension used for code
+py
+js
+html
+css
+java
+cpp
+c
+ts
+php
+json
+cs
+rb
+go
+rs
+swift
+kt
+sh
+sql
+jsx
+tsx
+lua
+md
+h
+xml
+yml
+yaml
+r
+dart
+bat
+ps1
+vue
+scala
+pl
+svelte
+ipynb
+toml
+ini
+hpp
+m
+asm
+hs
+ex
+exs
+erl
+clj
+gd
+groovy
+zig
+nim
+jl
+ml
+fs
+elm
+vb
+pas
+lisp
+scm
+rkt
+cr
+d
+f90
+wasm
+wat
+cob
+
+== cloud | Hosting | Name a cloud or web hosting provider
+AWS | amazon web services
+Azure | microsoft azure
+Google Cloud | gcp
+Vercel
+Netlify
+Heroku
+DigitalOcean
+Cloudflare | cloudflare pages
+GitHub Pages
+Firebase
+Oracle Cloud
+Linode
+Render
+Railway
+GoDaddy
+Hostinger
+IBM Cloud
+Fly.io | fly
+Hetzner
+OVH | ovhcloud
+Vultr
+Bluehost
+Supabase
+Namecheap
+SiteGround
+Alibaba Cloud
+Replit
+Glitch
+Akamai
+Fastly
+Backblaze
+Scaleway
+Kinsta
+WP Engine
+Deno Deploy
+PythonAnywhere
+Tencent Cloud
+Rackspace
+Wasabi
+Surge
+Neocities
+
+== jsarr | JavaScript | Name a JavaScript array method
+map
+filter
+forEach
+reduce
+push
+pop
+slice
+splice
+find
+includes
+indexOf
+join
+sort
+shift
+unshift
+concat
+some
+every
+reverse
+findIndex
+flat
+flatMap
+fill
+at
+keys
+values
+entries
+lastIndexOf
+reduceRight
+findLast
+findLastIndex
+toSorted
+toReversed
+toSpliced
+with
+toString
+copyWithin
+
+== os | Systems | Name an operating system
+Windows
+macOS | mac, osx
+Linux
+Ubuntu
+Android
+iOS
+ChromeOS
+Debian
+Fedora
+Arch Linux | arch
+Linux Mint | mint
+Kali Linux | kali
+CentOS
+Red Hat | rhel
+MS-DOS | dos
+FreeBSD
+Unix
+Pop!_OS
+Manjaro
+iPadOS
+openSUSE | suse
+Raspberry Pi OS | raspbian
+Gentoo
+Zorin OS | zorin
+Elementary OS | elementary
+watchOS
+tvOS
+Solaris
+OpenBSD
+NixOS
+Alpine
+Slackware
+SteamOS
+HarmonyOS
+Windows Phone
+Symbian
+BlackBerry OS | blackberry
+webOS
+Tizen
+KaiOS
+visionOS
+TempleOS
+NetBSD
+ReactOS
+Haiku
+BeOS
+Minix
+QNX
+AmigaOS
+OS/2
+RISC OS
+Fuchsia
+Redox
+SerenityOS
+Plan 9
+
+== clang | Languages | Name a programming language that starts with C
+C
+C++ | cpp
+C# | csharp
+COBOL
+Clojure
+CoffeeScript
+Crystal
+CUDA
+Carbon
+Cython
+ColdFusion
+Common Lisp
+Chapel
+Coq
+Ceylon
+Clean
+Cobra
+Curry
+Cg
+Chef
+Clipper
+Curl
+Cyclone
+Cuneiform
+CLU
+
+== browser | Web | Name a web browser
+Chrome | google chrome
+Firefox
+Safari
+Edge | microsoft edge
+Opera
+Brave
+Internet Explorer | ie
+Opera GX
+Vivaldi
+Tor | tor browser
+Arc
+Chromium
+DuckDuckGo
+Samsung Internet
+Zen
+UC Browser
+Netscape
+Waterfox
+LibreWolf
+Floorp
+Pale Moon
+Orion
+Thorium
+Mullvad Browser | mullvad
+Ladybird
+Yandex
+Maxthon
+Midori
+Lynx
+Konqueror
+GNOME Web | epiphany
+Falkon
+Mosaic
+SeaMonkey
+Qutebrowser
+Kiwi
+Puffin
+w3m
+Links
+NetSurf
+Dillo
+
+== sql | Databases | Name a SQL keyword
+SELECT
+FROM
+WHERE
+INSERT
+UPDATE
+DELETE
+JOIN
+CREATE
+DROP
+TABLE
+ORDER BY | order
+GROUP BY | group
+AND
+OR
+NOT
+NULL
+INTO
+VALUES
+SET
+LIKE
+AS
+ALTER
+LIMIT
+DISTINCT
+HAVING
+IN
+INNER
+LEFT
+RIGHT
+OUTER
+ON
+UNION
+BETWEEN
+EXISTS
+CASE
+WHEN
+THEN
+ELSE
+END
+INDEX
+PRIMARY KEY | primary
+FOREIGN KEY | foreign
+VIEW
+TRUNCATE
+COMMIT
+ROLLBACK
+GRANT
+REVOKE
+DEFAULT
+UNIQUE
+CHECK
+CONSTRAINT
+OFFSET
+FETCH
+WITH
+OVER
+PARTITION
+CROSS
+NATURAL
+USING
+INTERSECT
+EXCEPT
+MERGE
+RETURNING
+RECURSIVE
+WINDOW
+SAVEPOINT
+COLLATE
+ESCAPE
+TABLESAMPLE
+LATERAL
+
+== engine | Game dev | Name a game engine
+Unity
+Unreal Engine | unreal, ue5, ue4
+Godot
+GameMaker
+Roblox Studio | roblox
+CryEngine
+RPG Maker
+Construct | construct 3
+Source | source engine, source 2
+Frostbite
+Phaser
+Pygame
+Scratch
+Cocos2d | cocos, cocos creator
+Bevy
+LÖVE | love, love2d
+MonoGame
+Three.js
+Babylon.js | babylon
+Ren'Py
+GDevelop
+Defold
+Stride
+PlayCanvas
+Clickteam Fusion | fusion
+id Tech
+REDengine
+RE Engine
+Decima
+Creation Engine
+Lumberyard
+O3DE
+Solar2D | corona
+HaxeFlixel | flixel
+Raylib
+libGDX
+Pico-8
+TIC-80
+Panda3D
+jMonkeyEngine | jmonkey
+Ogre | ogre3d
+Irrlicht
+Torque
+GoldSrc
+Build engine
+Bitsy
+
+== bundler | Tools | Name a JavaScript build tool, bundler or package manager
+npm
+Webpack
+Vite
+Yarn
+pnpm
+Babel
+Bun
+esbuild
+Parcel
+Rollup
+Turbopack
+Gulp
+Grunt
+SWC
+Turborepo
+Nx
+Lerna
+Browserify
+Rspack
+tsup
+Snowpack
+Rolldown
+Metro
+Microbundle
+Farm
+Brunch
+
+== shell | Terminal | Name a command line shell
+Bash
+Zsh
+PowerShell | pwsh
+Command Prompt | cmd
+Fish
+sh | bourne shell
+Git Bash
+ksh | korn shell
+csh | c shell
+tcsh
+Dash
+Nushell | nu
+Ash
+BusyBox
+Xonsh
+Elvish
+mksh
+Ion
+Yash
+Oh
+es
+rc
