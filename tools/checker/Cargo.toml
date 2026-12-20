@@ -1,0 +1,9 @@
+[package]
+name = "oiab-checker"
+version = "1.0.0"
+edition = "2021"
+description = "Checks data/prompts.txt for One in a Binary"
+license-file = "../../LICENSE"
+publish = false
+
+[dependencies]
