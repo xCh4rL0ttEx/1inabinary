@@ -1,0 +1,21 @@
+name: Check prompts
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check prompts (Rust)
+        run: cargo run --quiet --manifest-path tools/checker/Cargo.toml
+
+      - name: Type check the game (TypeScript)
+        run: npx --yes -p typescript tsc --noEmit -p .
+
+      - name: Show today's dive (Ruby)
+        run: ruby tools/today.rb
