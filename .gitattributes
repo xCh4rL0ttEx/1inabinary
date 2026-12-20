@@ -1,0 +1,16 @@
+* text=auto eol=lf
+
+# languages
+*.html linguist-language=HTML
+*.css  linguist-language=CSS
+*.js   linguist-language=JavaScript
+*.ts   linguist-language=TypeScript
+*.rs   linguist-language=Rust
+*.rb   linguist-language=Ruby
+
+# count the tools too
+tools/** linguist-vendored=false linguist-detectable=true
+
+# prompts are data, not code
+data/*.txt linguist-detectable=false
+Cargo.lock linguist-generated=true
